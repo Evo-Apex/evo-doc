@@ -60,6 +60,12 @@ export default defineConfig({
         ],
       },
       {
+        text: '赛事与评分',
+        items: [
+          { text: 'Evo Evaluator 评分规则', link: '/rating/elo' },
+        ],
+      },
+      {
         text: '帮助与说明',
         items: [
           { text: '常见问题（FAQ）', link: '/faq/' },
