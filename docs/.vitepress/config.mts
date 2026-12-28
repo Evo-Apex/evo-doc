@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 
-const base = process.env.DOCS_BASE || '/Evo-doc/'
+const base = process.env.DOCS_BASE || '/evo-doc/'
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -57,6 +57,12 @@ export default defineConfig({
           { text: '电竞赛事与看直播', link: '/features/esports' },
           { text: '绑定「派圈助手」小程序', link: '/features/miniprogram' },
           { text: '历史赛季、多账号与分享', link: '/features/more' },
+        ],
+      },
+      {
+        text: '赛事转播',
+        items: [
+          { text: 'Evo Broadcast 开播攻略', link: '/broadcast/' },
         ],
       },
       {
